@@ -1,0 +1,14 @@
+# Raw cached EDGAR JSON — large and easily re-fetched via fetch_data.py
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+
+# Tableau lock/temp files
+tableau/~*.twbr
+tableau/*.tps
+
+# OS cruft
+.DS_Store
+Thumbs.db
